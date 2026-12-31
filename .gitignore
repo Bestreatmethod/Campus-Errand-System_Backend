@@ -1,0 +1,16 @@
+# 依赖
+node_modules/
+
+# 编译产物
+dist/
+
+# 运行时数据（真实业务数据不入库；首次启动自动创建空库）
+server/data/*.json
+
+# 日志与系统文件
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

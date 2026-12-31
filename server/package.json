@@ -1,0 +1,12 @@
+{
+  "name": "errand-local-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "跑腿小程序 · 轻量本地后端（零依赖，双端共享订单数据）",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "engines": { "node": ">=18" }
+}

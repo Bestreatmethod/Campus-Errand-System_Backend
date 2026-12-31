@@ -1,0 +1,22 @@
+{
+  "name": "errand-admin",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "跑腿小程序 · 管理后台（Vue3 + Element Plus，首期无登录）",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "element-plus": "2.14.8",
+    "vue": "3.5.46",
+    "vue-router": "4.3.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "5.2.4",
+    "vite": "5.4.21"
+  },
+  "engines": { "node": ">=18" }
+}
